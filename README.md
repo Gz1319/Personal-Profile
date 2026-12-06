@@ -2,5 +2,4 @@
 This is a profile about my work, you always can learn about my work simply.  
 
 ## My Work  
-### Tron Game  
-https://github.com/Gz1319/Tron_Game  
+### Tron Game: https://github.com/Gz1319/Tron_Game  
